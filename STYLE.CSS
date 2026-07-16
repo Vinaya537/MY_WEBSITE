@@ -1,0 +1,513 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    min-height:100vh;
+
+    background:linear-gradient(
+        135deg,
+        #1DB954,
+        #191414,
+        #121212
+    );
+
+    overflow:hidden;
+
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.container{
+
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+/* ===========================
+   PLAYER CARD
+=========================== */
+
+.player{
+
+    width:380px;
+
+    padding:35px;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+    box-shadow:
+
+    0 15px 35px rgba(0,0,0,.4);
+
+    text-align:center;
+
+    color:white;
+
+}
+
+
+
+/* ===========================
+   COVER IMAGE
+=========================== */
+
+.cover{
+
+    width:260px;
+    height:260px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    box-shadow:
+
+    0 10px 30px rgba(0,0,0,.5);
+
+    transition:.5s;
+
+}
+
+/* Rotate while playing */
+
+.cover.rotate{
+
+    animation:spin 10s linear infinite;
+
+}
+
+@keyframes spin{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+
+
+
+/* ===========================
+   SONG DETAILS
+=========================== */
+
+#title{
+
+    margin-top:25px;
+
+    font-size:28px;
+
+    font-weight:700;
+
+}
+
+#artist{
+
+    margin-top:8px;
+
+    color:#ddd;
+
+    font-size:17px;
+
+}
+
+
+
+
+
+/* ===========================
+   PROGRESS BAR
+=========================== */
+
+#progress{
+
+    width:100%;
+
+    margin-top:30px;
+
+    cursor:pointer;
+
+}
+
+.time{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-top:10px;
+
+    font-size:14px;
+
+    color:#ccc;
+
+}
+
+
+
+
+/* ===========================
+   CONTROLS
+=========================== */
+
+.controls{
+
+    margin-top:30px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:25px;
+
+}
+
+.controls button{
+
+    width:65px;
+
+    height:65px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:white;
+
+    color:#1DB954;
+
+    cursor:pointer;
+
+    font-size:24px;
+
+    transition:.3s;
+
+}
+
+.controls button:hover{
+
+    transform:scale(1.12);
+
+}
+
+#play{
+
+    width:80px;
+
+    height:80px;
+
+    font-size:28px;
+
+    background:#1DB954;
+
+    color:white;
+
+}
+
+
+
+/* ===========================
+   EXTRA BUTTONS
+=========================== */
+
+.extra{
+
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-top:30px;
+
+}
+
+.extra button{
+
+    width:55px;
+    height:55px;
+
+    border:none;
+    border-radius:50%;
+
+    background:rgba(255,255,255,.15);
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:20px;
+
+    transition:.3s;
+
+}
+
+.extra button:hover{
+
+    background:#1DB954;
+
+    transform:translateY(-5px);
+
+}
+
+.extra button.active{
+
+    background:#1DB954;
+
+}
+
+
+
+
+/* ===========================
+   EXTRA BUTTONS
+=========================== */
+
+.extra{
+
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-top:30px;
+
+}
+
+.extra button{
+
+    width:55px;
+    height:55px;
+
+    border:none;
+    border-radius:50%;
+
+    background:rgba(255,255,255,.15);
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:20px;
+
+    transition:.3s;
+
+}
+
+.extra button:hover{
+
+    background:#1DB954;
+
+    transform:translateY(-5px);
+
+}
+
+.extra button.active{
+
+    background:#1DB954;
+
+}
+
+
+
+/* ===========================
+   RANGE SLIDER
+=========================== */
+
+input[type=range]{
+
+    appearance:none;
+
+    height:6px;
+
+    border-radius:20px;
+
+    background:#555;
+
+}
+
+input[type=range]::-webkit-slider-thumb{
+
+    appearance:none;
+
+    width:18px;
+
+    height:18px;
+
+    border-radius:50%;
+
+    background:#1DB954;
+
+    cursor:pointer;
+
+}
+
+
+
+
+/* ===========================
+   RANGE SLIDER
+=========================== */
+
+input[type=range]{
+
+    appearance:none;
+
+    height:6px;
+
+    border-radius:20px;
+
+    background:#555;
+
+}
+
+input[type=range]::-webkit-slider-thumb{
+
+    appearance:none;
+
+    width:18px;
+
+    height:18px;
+
+    border-radius:50%;
+
+    background:#1DB954;
+
+    cursor:pointer;
+
+}
+
+
+
+
+/* ===========================
+   HOVER EFFECT
+=========================== */
+
+.player:hover{
+
+    transform:scale(1.02);
+
+    transition:.4s;
+
+}
+
+
+
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:480px){
+
+.player{
+
+    width:95%;
+
+    padding:25px;
+
+}
+
+.cover{
+
+    width:220px;
+
+    height:220px;
+
+}
+
+#title{
+
+    font-size:24px;
+
+}
+
+.controls button{
+
+    width:55px;
+
+    height:55px;
+
+}
+
+#play{
+
+    width:70px;
+
+    height:70px;
+
+}
+
+}
+
+
+
+
+
+/* ===========================
+   BACKGROUND ANIMATION
+=========================== */
+
+body{
+
+    animation:bg 12s ease infinite;
+
+    background-size:400% 400%;
+
+}
+
+@keyframes bg{
+
+0%{
+
+background-position:left;
+
+}
+
+50%{
+
+background-position:right;
+
+}
+
+100%{
+
+background-position:left;
+
+}
+
+}
